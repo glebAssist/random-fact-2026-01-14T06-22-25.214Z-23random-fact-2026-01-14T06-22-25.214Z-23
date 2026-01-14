@@ -1,2 +1,5 @@
-# random-fact-2026-01-14T06-22-25.214Z-23random-fact-2026-01-14T06-22-25.214Z-23
-"Daily unique fact: " + steps.code.$return_value.fact
+# Daily Random Fact
+
+Before air conditioning was invented, white cotton slipcovers were put on furniture to keep the air cool.
+
+*Generated on 2026-01-14T06:22:26.713Z*
